@@ -22,7 +22,7 @@ services:
       - "/tmp:mode=1777"
       - "/adguard/run:uid=1000,gid=1000"
     environment:
-      ADGUARD_PASSWORD_HASH: "${ADGUARD_PASSWORD_HASH:?Set ADGUARD_PASSWORD_HASH locally before starting}"
+      ADGUARD_PASSWORD_HASH: "${ADGUARD_PASSWORD_HASH:-}"
 volumes:
   config: {}
   data: {}
